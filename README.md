@@ -50,7 +50,7 @@
   <tr>
     <td align="center">
       <a href="https://github.com/Sk5704/Sign-Language-DL">
-        <img src="https://img.icons8.com/color/96/000000/sign-language.png" alt="Sign Language"/>
+        <img src="https://thumbs.dreamstime.com/b/sign-language-interpreting-banner-mandatory-label-blue-circle-isolated-white-simple-flat-style-vector-illustration-85258134.jpg" alt="Sign Language"/>
         <br/>
         <b>Sign Language Recognition</b>
       </a>
