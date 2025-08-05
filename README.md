@@ -40,7 +40,7 @@
     </td>
     <td align="center" width="50%">
       <a href="https://github.com/Sk5704/LipNet">
-        <img src="https://img.icons8.com/color/96/000000/lipstick.png" alt="LipNet"/>
+        <img src="https://www.121captions.com/wp-content/uploads/2022/06/liopa.jpg" alt="LipNet" height="80"/>
         <br/>
         <b>LipNet</b>
       </a>
@@ -50,7 +50,7 @@
   <tr>
     <td align="center">
       <a href="https://github.com/Sk5704/Sign-Language-DL">
-        <img src="https://thumbs.dreamstime.com/b/sign-language-interpreting-banner-mandatory-label-blue-circle-isolated-white-simple-flat-style-vector-illustration-85258134.jpg" alt="Sign Language"/>
+        <img src="https://thumbs.dreamstime.com/b/sign-language-interpreting-banner-mandatory-label-blue-circle-isolated-white-simple-flat-style-vector-illustration-85258134.jpg" alt="Sign Language" height="80"/>
         <br/>
         <b>Sign Language Recognition</b>
       </a>
@@ -58,7 +58,7 @@
     </td>
     <td align="center">
       <a href="https://github.com/Sk5704/heart-disease-prediction">
-        <img src="https://img.icons8.com/color/96/000000/heart-with-pulse.png" alt="Heart Disease"/>
+        <img src="https://miro.medium.com/v2/resize:fit:948/0*9ifX7PtUfKsgRTdO" alt="Heart Disease" height="80"/>
         <br/>
         <b>Heart Disease Prediction</b>
       </a>
@@ -67,18 +67,7 @@
   </tr>
 </table>
 
----
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Sk5704&show_icons=true&theme=radical" alt="GitHub Stats"/>
-</p>
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Sk5704&theme=radical" alt="GitHub Streak"/>
-</p>
-
----
 
 ## 🌐 Connect with Me
 
@@ -86,7 +75,7 @@
   <a href="mailto:siddhikadu5704@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
-  <a href="https://www.linkedin.com/in/your-linkedin-profile">
+  <a href="www.linkedin.com/in/siddhi-kadu-28b519257">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
 </p>
