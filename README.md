@@ -57,12 +57,12 @@
       <p>Deep learning model to classify sign language gestures.</p>
     </td>
     <td align="center">
-      <a href="https://github.com/Sk5704/heart-disease-prediction">
-        <img src="https://miro.medium.com/v2/resize:fit:948/0*9ifX7PtUfKsgRTdO" alt="Heart Disease" height="80"/>
+      <a href="https://github.com/Sk5704/Real-time-weather-insights-and-forecasts-powered-by-Power-BI.">
+        <img src="https://cdn-icons-png.flaticon.com/512/7038/7038514.png" alt="Weather Forecasts" height="80"/>
         <br/>
-        <b>Heart Disease Prediction</b>
+        <b>Weather Forecasts</b>
       </a>
-      <p>Predicting heart disease risk using ML models.</p>
+      <p>Real-time-weather-insights-and-forecasts-Dashboard-powered-by-Power-BI</p>
     </td>
   </tr>
 </table>
